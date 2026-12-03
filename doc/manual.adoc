@@ -339,6 +339,7 @@ View Switching
 |m	|Switch to main view.
 |d	|Switch to diff view.
 |l	|Switch to log view.
+|L	|Switch to reflog view.
 |p	|Switch to pager view.
 |t	|Switch to (directory) tree view.
 |f	|Switch to (file) blob view.

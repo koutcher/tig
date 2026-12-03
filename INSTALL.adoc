@@ -62,10 +62,10 @@ If your `iconv` library is not in the default library and include path, you need
 to pass the `--with-libiconv` option to `configure` to tell it where to look.
 
 If you have installed ncurses with brew, run configure with the following
-flags to have it properly detected (note this done out of the box if you
+flags to have it properly detected (note this is done out of the box if you
 build without `configure`):
 
-        $ ./configure LDFLAGS=-L/usr/local/opt/ncurses/lib CPPFLAGS=-I/usr/local/opt/ncurses/include
+        $ ./configure LDFLAGS=-L$HOMEBREW_PREFIX/opt/ncurses/lib CPPFLAGS=-I$HOMEBREW_PREFIX/opt/ncurses/include
 
 Installation using Homebrew
 ---------------------------
@@ -87,7 +87,7 @@ Installation on Linux
 Depending on your distribution, you may be able to use one of the following commands to install Tig on Linux:
 
         $ apt-get install tig (Debian, Ubuntu)
-        $ dnf install tig (Fedora)
+        $ dnf install tig (Red Hat, Fedora, CentOS, Rocky Linux, AlmaLinux)
         $ zypper install tig (openSUSE)
         $ pacman -S tig (Arch Linux)
         $ apk add tig (Alpine)

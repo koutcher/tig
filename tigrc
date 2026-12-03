@@ -276,6 +276,8 @@ bind generic	<PgUp>	move-page-up
 bind generic	-	move-page-up
 bind generic	<Home>	move-first-line
 bind generic	<End>	move-last-line
+# bind main	???	move-next-merge
+# bind main	???	move-prev-merge
 
 # Scrolling
 bind generic	|	scroll-first-col

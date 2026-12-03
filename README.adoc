@@ -25,9 +25,11 @@ Bugs and Feature Requests
 -------------------------
 Bugs and feature requests can be reported using the
 https://github.com/jonas/tig/issues[issue tracker] or by mail to the
-https://lore.kernel.org/git/[Git mailing list]. Ensure that the word
-"tig" is in the subject. For other Tig related questions please use
-Stack Overflow: https://stackoverflow.com/questions/tagged/tig[].
+https://lore.kernel.org/git/?q=tig[Git mailing list]. Ensure that the
+word "tig" is in the subject. For other Tig related questions please use
+Stack Overflow: https://stackoverflow.com/questions/tagged/tig[]. Keep
+in mind that Tig is largely in maintenance mode, with stable
+functionality and small, ongoing community contributions.
 
 If you are sending a bug report, please include the following information:
 
